@@ -1,0 +1,24 @@
+#include "Test/TestActor.h"
+
+#include "Components/SceneComponent.h"
+#include "Components/BillboardComponent.h"
+
+#include "Log/Log.h"
+
+ATestActor::ATestActor(const FObjectInitializer& ObjectInitializer)
+	:Super(ObjectInitializer)
+{
+	Value = 34;
+
+	RootComponent = ObjectInitializer.CreateDefaultSubobject<USceneComponent>(this, TEXT("RootComponent"));
+
+	Sprite = ObjectInitializer.CreateDefaultSubobject<UBillboardComponent>(this, TEXT("Sprite"));
+	Sprite->SetupAttachment(RootComponent);
+}
+
+void ATestActor::BeginPlay() 
+{
+	Super::BeginPlay();
+
+	UE_LOG(LogSeismicCore, Warning, TEXT("%s: on BeginPlay, Value is %d"), *GetName(), Value);
+}
