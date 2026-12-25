@@ -11,8 +11,8 @@ A custom Unreal Engine C++ project exploring **networked character movement**, c
 
 ## Key Files
 
-- [`SeismicCMC.h`](Source/SeismicCore/Public/Player/SeismicCMC.h) — Saved move definitions, prediction data setup, and tunable movement curve structs.
-- [`SeismicCMC.cpp`](Source/SeismicCore/Private/Player/SeismicCMC.cpp) — Compressed flag handling, custom velocity/braking overrides, air-control redirection, and live telemetry.
+- [`SeismicCMC.h`](SeismicCore/Public/Player/SeismicCMC.h) — Saved move definitions, prediction data setup, and tunable movement curve structs.
+- [`SeismicCMC.cpp`](SeismicCore/Private/Player/SeismicCMC.cpp) — Compressed flag handling, custom velocity/braking overrides, air-control redirection, and live telemetry.
 
 ## Tech Stack
 
